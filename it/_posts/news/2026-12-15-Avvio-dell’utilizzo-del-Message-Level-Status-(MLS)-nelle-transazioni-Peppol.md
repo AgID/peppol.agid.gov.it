@@ -2,11 +2,11 @@
 layout: post
 title: Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol
 lang: it
-ref: Avvio-dell’utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol
+ref: Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /it/news/Avvio-dell’utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol/
+permalink: /it/news/Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol/
 ---
 
 

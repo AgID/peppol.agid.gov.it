@@ -2,11 +2,11 @@
 layout: post
 title: Introduction of Message Level Status (MLS) in Peppol Transactions
 lang: en
-ref: Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactions
+ref: Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /en/news/Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactions/
+permalink: /en/news/Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions/
 ---
 
 The Message Level Status (MLS) is a new Peppol message associated with a document exchanged between two Access Points. It is used by the recipient’s Access Point (Corner 3) to notify the sender’s Access Point (Corner 2) of the document’s receipt status and the outcome of its delivery to the final recipient (Corner 4).

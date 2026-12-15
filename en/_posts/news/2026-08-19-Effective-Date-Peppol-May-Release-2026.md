@@ -9,7 +9,7 @@ categories: news
 permalink: /en/news/effective-date-peppol-may-release-2026/
 ---
 
-**Please note that on 17th August 2026, the updates relating to the May 2026 Release of OpenPeppol, as announced in the communication published on 9th July 2026, became effective.**
+Please note that on 17th August 2026, the updates relating to the May 2026 Release of OpenPeppol, as announced in the communication published on 9th July 2026, became effective.
 <!--more-->
 
 The technical specifications currently in force are available at the following addresses:

@@ -8,7 +8,7 @@ tags:
 categories: news
 permalink: /en/news/Unified-SMP Specifics-Portal Online-Validator and- On-boarding -Platform - technical-maintenance-notice-30/10/2026-at- 2_00 pm-3_30/
 ---
-**Notice is hereby given that the PA Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform will undergo technical maintenance from approximately 2:00 pm to 3:30 pm on 30th October 2026.**
+Notice is hereby given that the PA Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform will undergo technical maintenance from approximately 2:00 pm to 3:30 pm on 30th October 2026.
 <!--more-->
 
 During this period, the systems may be unavailable and therefore there may be some disruption in the receipt of orders from Participants registered.

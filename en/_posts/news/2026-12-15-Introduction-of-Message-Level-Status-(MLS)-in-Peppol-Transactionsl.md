@@ -1,29 +1,26 @@
 ---
 layout: post
-title: Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol
-lang: it
-ref: Avvio-dell’utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol
+title: Introduction of Message Level Status (MLS) in Peppol Transactions
+lang: en
+ref: Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactions
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /it/news/Avvio-dell’utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol/
+permalink: /en/news/Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactions/
 ---
 
+The Message Level Status (MLS) is a new Peppol message associated with a document exchanged between two Access Points. It is used by the recipient’s Access Point (Corner 3) to notify the sender’s Access Point (Corner 2) of the document’s receipt status and the outcome of its delivery to the final recipient (Corner 4).
+<!--more-->
 
-Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol
- <!--more-->
-
-Il Message Level Status (MLS) è un nuovo messaggio Peppol associato a un documento scambiato tra due Access Point, utilizzato dall’AP del destinatario (Corner 3) per comunicarne all’AP del mittente (Corner 2) lo stato di ricezione e l’esito dell’inoltro al destinatario finale (Corner 4). 
-I Service Provider sono chiamati a predisporre i propri sistemi per supportare entrambe le funzionalità di invio e ricezione. Nello specifico:
-•	i gestori di SMP dovranno registrare e pubblicare la capability MLS di ricezione degli AP censiti sul proprio SMP, mantenendola aggiornata quando un AP viene attivato, modificato o disattivato
-•	i gestori di AP dovranno predisporre l'Access Point per inviare e ricevere MLS, applicare per ogni transazione la modalità richiesta dal mittente e verificare il corretto comportamento nei casi previsti.
-La documentazione è pubblicata all’interno delle [OpenPeppol eDEC Specifications](https://docs.peppol.eu/edelivery/). 
-La roadmap di attivazione indicata da OpenPeppol prevede:
-•	**28 febbraio 2027**: termine della prima fase, con attivazione della ricezione degli MLS e registrazione delle relative capacità di ricezione degli AP sugli SMP;
-•	**31 marzo 2027**: termine della seconda fase, con attivazione dell’invio degli MLS da parte di tutti gli AP.
+Service Providers are required to prepare their systems to support both sending and receiving MLS messages. Specifically:
+•	SMP providers must register and publish the MLS receiving capabilities of the Access Points registered in their SMP and keep this information up to date whenever an Access Point is activated, modified or deactivated.
+•	AP providers must configure their Access Points to send and receive MLS messages, use the MLS mode requested by the sender for each transaction, and verify that their systems behave correctly in the relevant scenarios.
+The documentation is available as part of the [OpenPeppol eDEC Specifications](https://docs.peppol.eu/edelivery/).
+The implementation roadmap set out by OpenPeppol includes the following milestones:
+•	**28 February 2027**: completion of the first phase, including enabling MLS reception and registering the relevant Access Point receiving capabilities in SMPs;
+•	**31 March 2027**: completion of the second phase, including enabling all Access Points to send MLS messages.
+AgID, as the operator of the SMP Unico della PA, has begun the necessary adaptation activities to enable the registration and publication of the MLS receiving capabilities of the Access Points using this infrastructure.
+The SMP Unico della PA is expected to be updated in January 2027.
+This will be followed by a phase-in period during which each Access Point’s MLS receiving capability will be registered in the SMP Unico della PA at the request of the relevant Service Provider.
  
-Si comunica che AgID, in qualità di gestore del SMP Unico della PA, ha avviato le attività di adeguamento necessarie a consentire la registrazione e la pubblicazione delle capacità di ricezione MLS degli AP che utilizzano tale infrastruttura.
-Si prevede che l’SMP Unico della PA sarà aggiornato nel mese di gennaio 2027.
-Seguirà una fase di attivazione (“phase-in”) durante la quale sarà registrata su SMP Unico la capability di ricezione MLS di ciascun AP su richiesta del Service Provider.
- 
-Si ricorda che i Service Provider dovranno verificare le funzionalità MLS utilizzando il test bed di OpenPeppol e i relativi casi di prova, la cui disponibilità è prevista a partire da dicembre 2026.
+Service Providers are reminded that they will be required to test their MLS functionalities using the OpenPeppol test bed and the associated test cases, which are expected to be available from December 2026.

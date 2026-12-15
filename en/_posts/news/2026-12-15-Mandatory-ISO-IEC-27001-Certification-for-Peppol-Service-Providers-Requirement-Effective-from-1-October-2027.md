@@ -1,25 +1,25 @@
 ---
 layout: post
-title: Certificazione ISO/IEC 27001 obbligatoria per i Service Provider Peppol Aggiornamento data di decorrenza dell’obbligo al 1° ottobre
-lang: it
-ref: Certificazione-ISO/IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell’obbligo-al-primo-ottobre
+title: Mandatory ISO/IEC 27001 Certification for Peppol Service Providers - Requirement Effective from 1 October 2027
+lang: en
+ref: Mandatory-ISO-IEC-27001-Certification-for-Peppol-Service-Providers-Requirement-Effective-from-1-October-2027
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /it/news/Certificazione-ISO/IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell’obbligo-al-primo-ottobre
+permalink: /en/news/Mandatory-ISO-IEC-27001-Certification-for-Peppol-Service-Providers-Requirement-Effective-from-1-October-2027/
 ---
 
-Si comunica che OpenPeppol ha posticipato al **1° ottobre 2027** la decorrenza dell’obbligo di possesso di una certificazione ISO/IEC 27001 valida per tutti i Service Provider Peppol, di cui è stata data evidenza tramite relativa [news del 8 luglio 2026](https://peppol.agid.gov.it/it/news/Certificazione-ISO/IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell’obbligo-al-1°-ottobre). 
+Mandatory ISO/IEC 27001 Certification for Peppol Service Providers | Requirement Effective from 1 October 2027
  <!--more-->
- 
-Si ricorda che i Service Provider che già dispongono di una certificazione ISO/IEC 27001 devono verificare che lo **Statement of Applicability**(SOA) copra esplicitamente l’ambito delle operazioni Peppol (Access Point, Service Metadata Publisher, End User Identification, gestione documenti, controlli di integrità, logging e audit trail, backup e continuità operativa). I Service Provider che non dispongono ancora della certificazione devono avviare tempestivamente il progetto di implementazione, coinvolgendo un organismo di certificazione accreditato specializzato in ISO/IEC 27001.
-Si riporta il calendario aggiornato:
-•	**30 giugno 2026 (T0)**: Scadenza per la presentazione di richiesta di equivalenza di altri certificati già posseduti
-•	**1° settembre 2026 (T1)**: Scadenza per la presentazione dei certificati ISO/IEC 27001 già in possesso
-•	**1° ottobre 2026 (T2)**: Scadenza per la presentazione delle evidenze per i progetti di certificazione in corso
-•	**1° febbraio 2027 (T3)**: Primo rapporto di stato di avanzamento sui lavori di certificazione in corso
-•	**1° maggio 2027 (T4)**: Secondo rapporto di stato di avanzamento sui lavori di certificazione in corso
-•	**1° ottobre 2027 (T5)**: Scadenza obbligatoria per il conseguimento della certificazione
- 
-Per ulteriori informazioni si rimanda alla pagina dedicata [ISO/IEC 27001](https://openpeppol.atlassian.net/wiki/spaces/Security/pages/5232230408/ISO+IEC+27001) di OpenPeppol e nel piano di implementazione in essa pubblicato.
+OpenPeppol has postponed the effective date of the requirement for all Peppol Service Providers to hold valid ISO/IEC 27001 certification to 1 October 2027. This requirement was previously announced in the related [news item published on 8th July 2026](https://peppol.agid.gov.it/en/news/ISO-IEC-27001-Certification-Mandatory-for-Peppol-Service-Providers-from-1-July-2027/).
+Service Providers that already hold ISO/IEC 27001 certification are reminded to verify that their Statement of Applicability (SoA) explicitly covers Peppol operations, including Access Point services, Service Metadata Publisher services, End User Identification, document management, integrity controls, logging and audit trails, backups, and business continuity.
+Service Providers that are not yet certified should promptly initiate their ISO/IEC 27001 implementation project and engage an accredited certification body specialising in ISO/IEC 27001.
+The updated schedule is set out below:
+•	**30 June 2026 (T0)**: deadline for submitting requests for an equivalence assessment of other existing certifications;
+•	**1 September 2026 (T1)**: deadline for submitting existing ISO/IEC 27001 certificates;
+•	**1 October 2026 (T2)**: deadline for submitting evidence of ongoing certification projects;
+•	**1 February 2027 (T3)**: deadline for submitting the first progress report on ongoing certification activities;
+•	**1 May 2027 (T4)**: deadline for submitting the second progress report on ongoing certification activities;
+•	**1 October 2027 (T5)**: deadline for obtaining [ISO/IEC 27001](https://openpeppol.atlassian.net/wiki/spaces/Security/pages/5232230408/ISO+IEC+27001+Implementation+plan) certification. 
 
+For further information, please refer to OpenPeppol’s dedicated ISO/IEC 27001 page and the implementation plan published there.

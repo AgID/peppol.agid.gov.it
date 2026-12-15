@@ -10,10 +10,9 @@ permalink: /it/news/Avvio-dell’utilizzo-del-Message-Level-Status-(MLS)-nelle-t
 ---
 
 
-Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol
+Il Message Level Status (MLS) è un nuovo messaggio Peppol associato a un documento scambiato tra due Access Point, utilizzato dall’AP del destinatario (Corner 3) per comunicarne all’AP del mittente (Corner 2) lo stato di ricezione e l’esito dell’inoltro al destinatario finale (Corner 4). 
  <!--more-->
 
-Il Message Level Status (MLS) è un nuovo messaggio Peppol associato a un documento scambiato tra due Access Point, utilizzato dall’AP del destinatario (Corner 3) per comunicarne all’AP del mittente (Corner 2) lo stato di ricezione e l’esito dell’inoltro al destinatario finale (Corner 4). 
 I Service Provider sono chiamati a predisporre i propri sistemi per supportare entrambe le funzionalità di invio e ricezione. Nello specifico:
 •	i gestori di SMP dovranno registrare e pubblicare la capability MLS di ricezione degli AP censiti sul proprio SMP, mantenendola aggiornata quando un AP viene attivato, modificato o disattivato
 •	i gestori di AP dovranno predisporre l'Access Point per inviare e ricevere MLS, applicare per ogni transazione la modalità richiesta dal mittente e verificare il corretto comportamento nei casi previsti.

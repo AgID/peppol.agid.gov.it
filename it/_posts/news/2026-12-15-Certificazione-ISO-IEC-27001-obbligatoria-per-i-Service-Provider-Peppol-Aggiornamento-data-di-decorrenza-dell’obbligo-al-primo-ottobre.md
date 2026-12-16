@@ -6,7 +6,7 @@ ref: Certificazione-ISO-IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Agg
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /it/news/Certificazione-ISO-IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell-obbligo-al-primo-ottobre
+permalink: /it/news/Certificazione-ISO-IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell-obbligo-al-primo-ottobre/
 ---
 
 Si comunica che OpenPeppol ha posticipato al **1° ottobre 2027** la decorrenza dell’obbligo di possesso di una certificazione ISO/IEC 27001 valida per tutti i Service Provider Peppol, di cui è stata data evidenza tramite relativa [news del 8 luglio 2026](https://peppol.agid.gov.it/it/news/Certificazione-ISO/IEC-27001-obbligatoria-per-i-Service-Provider-Peppol-Aggiornamento-data-di-decorrenza-dell’obbligo-al-1°-ottobre). 

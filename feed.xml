@@ -1,4 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://peppol.agid.gov.it/feed.xml" rel="self" type="application/atom+xml" /><link href="https://peppol.agid.gov.it/" rel="alternate" type="text/html" /><updated>2026-12-16T09:23:12+00:00</updated><id>https://peppol.agid.gov.it/feed.xml</id><title type="html">PEPPOL</title><entry xml:lang="it"><title type="html">Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol</title><link href="https://peppol.agid.gov.it/it/news/Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol/" rel="alternate" type="text/html" title="Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/it/news/Avvio-dell%E2%80%99utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol</id><content type="html" xml:base="https://peppol.agid.gov.it/it/news/Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol/">&lt;p&gt;Il Message Level Status (MLS) è un nuovo messaggio Peppol associato a un documento scambiato tra due Access Point, utilizzato dall’AP del destinatario (Corner 3) per comunicarne all’AP del mittente (Corner 2) lo stato di ricezione e l’esito dell’inoltro al destinatario finale (Corner 4). 
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://peppol.agid.gov.it/feed.xml" rel="self" type="application/atom+xml" /><link href="https://peppol.agid.gov.it/" rel="alternate" type="text/html" /><updated>2026-12-16T09:29:42+00:00</updated><id>https://peppol.agid.gov.it/feed.xml</id><title type="html">PEPPOL</title><entry xml:lang="en"><title type="html">Mandatory ISO/IEC 27001 Certification for Peppol Service Providers - Requirement Effective from 1 October 2027</title><link href="https://peppol.agid.gov.it/en/news/Mandatory-ISO-IEC-27001-Certification-for-Peppol-Service-Providers-Requirement-Effective-from-1-October-2027/" rel="alternate" type="text/html" title="Mandatory ISO/IEC 27001 Certification for Peppol Service Providers - Requirement Effective from 1 October 2027" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/Mandatory-ISO-IEC-27001-Certification-for-Peppol-Service-Providers-Requirement-Effective-from-1-October-2027</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/Mandatory-ISO-IEC-27001-Certification-for-Peppol-Service-Providers-Requirement-Effective-from-1-October-2027/">&lt;p&gt;Mandatory ISO/IEC 27001 Certification for Peppol Service Providers | Requirement Effective from 1 October 2027
+ &lt;!--more--&gt;
+OpenPeppol has postponed the effective date of the requirement for all Peppol Service Providers to hold valid ISO/IEC 27001 certification to 1 October 2027. This requirement was previously announced in the related &lt;a href=&quot;https://peppol.agid.gov.it/en/news/ISO-IEC-27001-Certification-Mandatory-for-Peppol-Service-Providers-from-1-July-2027/&quot;&gt;news item published on 8th July 2026&lt;/a&gt;.
+Service Providers that already hold ISO/IEC 27001 certification are reminded to verify that their Statement of Applicability (SoA) explicitly covers Peppol operations, including Access Point services, Service Metadata Publisher services, End User Identification, document management, integrity controls, logging and audit trails, backups, and business continuity.
+Service Providers that are not yet certified should promptly initiate their ISO/IEC 27001 implementation project and engage an accredited certification body specialising in ISO/IEC 27001.
+The updated schedule is set out below:
+•	&lt;strong&gt;30 June 2026 (T0)&lt;/strong&gt;: deadline for submitting requests for an equivalence assessment of other existing certifications;
+•	&lt;strong&gt;1 September 2026 (T1)&lt;/strong&gt;: deadline for submitting existing ISO/IEC 27001 certificates;
+•	&lt;strong&gt;1 October 2026 (T2)&lt;/strong&gt;: deadline for submitting evidence of ongoing certification projects;
+•	&lt;strong&gt;1 February 2027 (T3)&lt;/strong&gt;: deadline for submitting the first progress report on ongoing certification activities;
+•	&lt;strong&gt;1 May 2027 (T4)&lt;/strong&gt;: deadline for submitting the second progress report on ongoing certification activities;
+•	&lt;strong&gt;1 October 2027 (T5)&lt;/strong&gt;: deadline for obtaining &lt;a href=&quot;https://openpeppol.atlassian.net/wiki/spaces/Security/pages/5232230408/ISO+IEC+27001+Implementation+plan&quot;&gt;ISO/IEC 27001&lt;/a&gt; certification.&lt;/p&gt;
+
+&lt;p&gt;For further information, please refer to OpenPeppol’s dedicated ISO/IEC 27001 page and the implementation plan published there.&lt;/p&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">Mandatory ISO/IEC 27001 Certification for Peppol Service Providers Requirement Effective from 1 October 2027</summary></entry><entry xml:lang="it"><title type="html">Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol</title><link href="https://peppol.agid.gov.it/it/news/Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol/" rel="alternate" type="text/html" title="Avvio dell’utilizzo del Message Level Status (MLS) nelle transazioni Peppol" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/it/news/Avvio-dell%E2%80%99utilizzo-del-Message-Level-Status-(MLS)-nelle-transazioni-Peppol</id><content type="html" xml:base="https://peppol.agid.gov.it/it/news/Avvio-dell-utilizzo-del-Message-Level-Status-MLS-nelle-transazioni-Peppol/">&lt;p&gt;Il Message Level Status (MLS) è un nuovo messaggio Peppol associato a un documento scambiato tra due Access Point, utilizzato dall’AP del destinatario (Corner 3) per comunicarne all’AP del mittente (Corner 2) lo stato di ricezione e l’esito dell’inoltro al destinatario finale (Corner 4). 
  &lt;!--more--&gt;&lt;/p&gt;
 
 &lt;p&gt;I Service Provider sono chiamati a predisporre i propri sistemi per supportare entrambe le funzionalità di invio e ricezione. Nello specifico:
@@ -175,114 +188,4 @@ Order Only, Ordering, Order Agreement, Despatch Advice:&lt;/p&gt;
   &lt;li&gt;Removed rule BR-CO-25&lt;/li&gt;
   &lt;li&gt;Update rule PEPPOL-EN16931-R004&lt;/li&gt;
   &lt;li&gt;Added in rule PEPPOL-EN16931-R007 for France 2 new temporary profiles on UBL Invoice and Credit Note&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">We inform you that the updates related to the May Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses: Billing Order only Ordering Order Agreement Dispatch Advice These updates will be mandatory starting from 17th of August 2026, nevertheless we advise implementing these changes in time and downloading the schematron for the validation of the updated documents.</summary></entry><entry xml:lang="it"><title type="html">Peppol May Release 2026</title><link href="https://peppol.agid.gov.it/it/news/Peppol%20May%20Release%202026/" rel="alternate" type="text/html" title="Peppol May Release 2026" /><published>2026-07-09T00:00:00+00:00</published><updated>2026-07-09T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/it/news/Peppol%20May%20Release%202026</id><content type="html" xml:base="https://peppol.agid.gov.it/it/news/Peppol%20May%20Release%202026/">&lt;p&gt;Si comunica che sono stati pubblicati gli aggiornamenti relativi alla May Release 2026 di OpenPeppol, le cui release notes complete sono disponibili agli indirizzi:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/invoice/guide/release-notes-it/main.html&quot;&gt;Fatturazione&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/3-order-only/main.html&quot;&gt;Ordinazione Semplice&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/28-ordering/main.html&quot;&gt;Ordinazione Completa&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/42-orderagreement/main.html&quot;&gt;Ordinazione Pre-Concordata&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/30-despatchadvice/main.html&quot;&gt;Documento di Trasporto&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno &lt;strong&gt;17 agosto 2026&lt;/strong&gt;, ciononostante si consiglia di recepire per tempo tali modifiche e di scaricare gli schematron per la validazione dei documenti aggiornati.
-&lt;!--more--&gt;&lt;/p&gt;
-
-&lt;p&gt;Le specifiche tecniche che rimarranno in vigore fino al giorno 16 agosto 2026 sono disponibili agli indirizzi:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index_fatt.jsp&quot;&gt;Fatturazione&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index.jsp&quot;&gt;Altri processi (Ordinazione semplice, Ordinazione completa, Ordinazione pre-concordata, Documento di trasporto)&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Di seguito si riportano i cambiamenti effettuati con la May Release 2026:&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Cambiamenti alla sintassi, code lists e artefatti di validazione - &lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/&quot;&gt;Altri processi (ordine, ordine con risposta, ordine pre-concordato e documento di trasporto)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;Cambiamenti alla sintassi
-Ordine:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Aggiunta la nuova struttura cac:QuotationLineReference contenente l’elemento cbc:LineID all’interno della struttura cac:OrderLine per indicare il riferimento ad una specifica riga del documento di preventivo.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Cambiamenti alle code lists e artefatti di validazione&lt;/p&gt;
-
-&lt;p&gt;Ordine, Risposta all’Ordine, Ordine Pre-Concordato, Documento di Trasporto:&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Electronic Address Scheme (EAS)
-    &lt;ul&gt;
-      &lt;li&gt;Aggiunti: 0242,0245,0246,0248&lt;/li&gt;
-      &lt;li&gt;Rimossi: 0037,0177,0193,0212,0213,0215,0147,0154,0170,0194,0203,0217&lt;/li&gt;
-      &lt;li&gt;Modificati: 0088,0096,0184,0190,0191,0192,0195,0196,0198,0204,9959&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;ISO 6523 ICD list
-    &lt;ul&gt;
-      &lt;li&gt;Aggiunti: 0245,0246,0247,0248&lt;/li&gt;
-      &lt;li&gt;Modificati: 0096,0158,0241,0243&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;ISO 4217 Currency codes
-    &lt;ul&gt;
-      &lt;li&gt;Rimossi: ANG, BGN, STD&lt;/li&gt;
-      &lt;li&gt;Aggiunti: STN, XCG&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;UNCL7161
-    &lt;ul&gt;
-      &lt;li&gt;Aggiunti: CAX, CAY, CAZ, DAC, DAF, DAG, DAH, DAI, DAJ, DAK, DAL, DAM, DAN, DAO, DAP, DAQ, PRV&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;Modifica da “warning” a “fatal” la severità delle regole PEPPOL-COMMON-R052 (Danimarca) e PEPPOL-COMMON-R053 (Danimarca).&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Inserimento delle nuove regole PEPPOL-COMMON-R054 (Paesi Bassi), PEPPOL-COMMON-R055 (Paesi Bassi), PEPPOL-COMMON-R056-1 (Paesi Bassi), PEPPOL-COMMON-R056-2 (Paesi Bassi), PEPPOL-COMMON-R057 (Paesi Bassi) con severità “warning”. Le regole saranno poste a severità “fatal” in una successiva release.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Aggiornamento schematron&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Aggiornamento schematron&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Cambiamenti alla documentazione, alle code lists e artefatti di validazione – &lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/my_index_fatt.jsp&quot;&gt;Fatturazione&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p&gt;Cambiamenti alla documentazione&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Inserito nuovo profilo opzionale Profilo 02 – Fatturazione con risposta che consente di gestire un processo in cui a seguito della ricezione della fattura, è richiesto l’invio di una risposta alla fattura. Questo profilo richiede una registrazione separata nell’SMP e utilizza il documento di Invoice Response BIS. Le specifiche di questo documento sono disponibili sul portale specifiche di OpenPeppol &lt;a href=&quot;https://docs.peppol.eu/poacc/upgrade-3/upcoming/&quot;&gt;Other BIS&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Cambiamenti alle code lists e artefatti di validazione&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Electronic Address Scheme (EAS)
-    &lt;ul&gt;
-      &lt;li&gt;Rimossi: 0037,0147,0154,0170,0177,0193,0194 ,0203 ,0212,0213,0215,0217&lt;/li&gt;
-      &lt;li&gt;Modificati: 0088,0184,0190,0191,0192,0195,0196,0198,0199,0204,9959&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;ISO 6523 ICD list
-    &lt;ul&gt;
-      &lt;li&gt;Aggiunti: 0246,0247,0248&lt;/li&gt;
-      &lt;li&gt;Modificati: 0096,0158,0208,0241,0243&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;ISO 4217 Currency codes
-    &lt;ul&gt;
-      &lt;li&gt;Rimossi: ANG, BGN&lt;/li&gt;
-      &lt;li&gt;Aggiunti: XCG&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;
-    &lt;p&gt;Modifica da “warning” a “fatal” della severità delle regole PEPPOL-COMMON-R052 (Danimarca) e PEPPOL-COMMON-R053 (Danimarca).&lt;/p&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Inserimento delle nuove regole PEPPOL-COMMON-R054 (Paesi Bassi), PEPPOL-COMMON-R055 (Paesi Bassi), PEPPOL-COMMON-R056-1 (Paesi Bassi), PEPPOL-COMMON-R056-2 (Paesi Bassi), PEPPOL-COMMON-R057 (Paesi Bassi) con severità “warning”. Le regole saranno poste a severità “fatal” in una successiva release.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;Aggiornamento schematron EN 16931&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Aggiornamento schematron EN 16931&lt;/li&gt;
-  &lt;li&gt;Eliminazione regola BR-CO-25&lt;/li&gt;
-  &lt;li&gt;Aggiornamento regola PEPPOL-EN16931-R004.&lt;/li&gt;
-  &lt;li&gt;Aggiunta nella regola PEPPOL-EN16931-R007 (Francia) di due nuovi profili temporanei per Fattura UBL e Nota di Credito&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><category term="it" /><category term="news" /><summary type="html">Si comunica che sono stati pubblicati gli aggiornamenti relativi alla May Release 2026 di OpenPeppol, le cui release notes complete sono disponibili agli indirizzi: Fatturazione Ordinazione Semplice Ordinazione Completa Ordinazione Pre-Concordata Documento di Trasporto Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno 17 agosto 2026, ciononostante si consiglia di recepire per tempo tali modifiche e di scaricare gli schematron per la validazione dei documenti aggiornati.</summary></entry></feed>
+&lt;/ul&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">We inform you that the updates related to the May Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses: Billing Order only Ordering Order Agreement Dispatch Advice These updates will be mandatory starting from 17th of August 2026, nevertheless we advise implementing these changes in time and downloading the schematron for the validation of the updated documents.</summary></entry></feed>

@@ -1,6 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://peppol.agid.gov.it/feed.xml" rel="self" type="application/atom+xml" /><link href="https://peppol.agid.gov.it/" rel="alternate" type="text/html" /><updated>2026-12-24T12:29:50+00:00</updated><id>https://peppol.agid.gov.it/feed.xml</id><title type="html">PEPPOL</title><entry xml:lang="en"><title type="html">Peppol November Release 2026 and updates to the FatturaPA and European Invoicing specifications</title><link href="https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications/" rel="alternate" type="text/html" title="Peppol November Release 2026 and updates to the FatturaPA and European Invoicing specifications" /><published>2026-12-24T00:00:00+00:00</published><updated>2026-12-24T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications/">&lt;p&gt;It is hereby announced that the updates relating to the OpenPeppol November Release 2026 for the Billing and Other Processes have been published.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.9.0">Jekyll</generator><link href="https://peppol.agid.gov.it/feed.xml" rel="self" type="application/atom+xml" /><link href="https://peppol.agid.gov.it/" rel="alternate" type="text/html" /><updated>2026-12-24T13:13:32+00:00</updated><id>https://peppol.agid.gov.it/feed.xml</id><title type="html">PEPPOL</title><entry xml:lang="en"><title type="html">Peppol November Release 2026 and updates to the FatturaPA and European Invoicing specifications</title><link href="https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications/" rel="alternate" type="text/html" title="Peppol November Release 2026 and updates to the FatturaPA and European Invoicing specifications" /><published>2026-12-24T00:00:00+00:00</published><updated>2026-12-24T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications/">&lt;p&gt;It is hereby announced that the updates relating to the OpenPeppol November Release 2026 for the Billing and Other Processes have been published.&lt;/p&gt;
 
 &lt;p&gt;These updates will become mandatory starting from &lt;strong&gt;22nd February 2027&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;At the same time, the following updates for the Billing process have also been published: the new versions of the FatturaPA and FatturaPR format Technical Specifications (FPA_v1.5 Technical Specifications, FPR_v1.10 Technical Specifications and SDI_v2.1 controls) and the Technical Rules for European invoices (Italian Revenue Agency Technical Rules for the management of European invoices, version 2.7).&lt;/p&gt;
+
+&lt;p&gt;These updates will become mandatory starting from &lt;strong&gt;11th January 2027&lt;/strong&gt;.&lt;/p&gt;
 
 &lt;p&gt;We inform you that the updates related to the November Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses:&lt;/p&gt;
 
@@ -16,6 +20,7 @@
 &lt;!--more--&gt;&lt;/p&gt;
 
 &lt;p&gt;The current documentation, accessible until 21st of February 2027, is available at the following addresses:&lt;/p&gt;
+
 &lt;ul&gt;
   &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index_fatt-ENG.jsp&quot;&gt;Billing&lt;/a&gt;;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index-ENG.jsp&quot;&gt;Other Processes (Order only, Ordering, Order Agreement, Despatch Advice)&lt;/a&gt;.&lt;/li&gt;
@@ -49,12 +54,12 @@
       &lt;li&gt;Added: 
  752,753,754,755,756,757,758,759,762,767,768,769,771,772,773,774,776,777,778,779,813,814,815,816,817,818,819,826,827,828,829,831,832,834,835,836,837,838,839,842,843,844,845,846,847,848,849,854,857,858,859,866,867,868,869,871,872,873,874,875,876,877,878,879,891,892,893,894&lt;/li&gt;
       &lt;li&gt;Removed: 1999&lt;/li&gt;
-      &lt;li&gt;Change from “warning” to “fatal” of the severity of rules PEPPOL-COMMON-R054 (Netherlands), PEPPOL-COMMON-R055 (Netherlands), PEPPOL-COMMON-R056-1 (Netherlands), PEPPOL-COMMON-R056-2 (Netherlands), PEPPOL-COMMON-R057 (Netherlands).&lt;/li&gt;
-      &lt;li&gt;Changed text of rules PEPPOL-COMMON-R040 (International), PEPPOL-COMMON-R044 (Italy), PEPPOL-COMMON-R045 (Italy), PEPPOL-COMMON-R046 (Italy), PEPPOL-COMMON-R047 (Italy).&lt;/li&gt;
-      &lt;li&gt;Introduction of new rules PEPPOL-COMMON-R058 (Luxemburg), PEPPOL-COMMON-R059 (Luxemburg), PEPPOL-COMMON-R062 (Belgium).&lt;/li&gt;
-      &lt;li&gt;Removed rule PEPPOL-T01-R002.&lt;/li&gt;
     &lt;/ul&gt;
   &lt;/li&gt;
+  &lt;li&gt;Change from “warning” to “fatal” of the severity of rules PEPPOL-COMMON-R054 (Netherlands), PEPPOL-COMMON-R055 (Netherlands), PEPPOL-COMMON-R056-1 (Netherlands), PEPPOL-COMMON-R056-2 (Netherlands), PEPPOL-COMMON-R057 (Netherlands).&lt;/li&gt;
+  &lt;li&gt;Changed text of rules PEPPOL-COMMON-R040 (International), PEPPOL-COMMON-R044 (Italy), PEPPOL-COMMON-R045 (Italy), PEPPOL-COMMON-R046 (Italy), PEPPOL-COMMON-R047 (Italy).&lt;/li&gt;
+  &lt;li&gt;Introduction of new rules PEPPOL-COMMON-R058 (Luxemburg), PEPPOL-COMMON-R059 (Luxemburg), PEPPOL-COMMON-R062 (Belgium).&lt;/li&gt;
+  &lt;li&gt;Removed rule PEPPOL-T01-R002.&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;p&gt;&lt;strong&gt;Schematron update&lt;/strong&gt;&lt;/p&gt;
@@ -80,7 +85,7 @@
       &lt;li&gt;Added: 0245,0249,0250,0251&lt;/li&gt;
     &lt;/ul&gt;
   &lt;/li&gt;
-  &lt;li&gt;VATEX codelist
+  &lt;li&gt;VATEX code list
     &lt;ul&gt;
       &lt;li&gt;Added: VATEX-ES-N1, VATEX-ES-N2, VATEX-ES-IVA20, VATEX-ES-IVA21, VATEX-ES-IVA22, VATEX-ES-IVA23/24, VATEX-ES-IVA25, VATEX-ES-IVA140BIS, VATEX-ES-OTROS, VATEX-ES-IGIC1TR, VATEX-ES-IGIC11, VATEX-ES-IGIC12, VATEX-ES-IGIC13, VATEX-ES-IGIC25, VATEX-ES-IGIC47, VATEX-ES-IGIC90, VATEX-ES-IPSI7, VATEX-ES-IPSI8&lt;/li&gt;
     &lt;/ul&gt;
@@ -100,7 +105,114 @@
 
 &lt;ul&gt;
   &lt;li&gt;Update of schematron EN 16931.&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">It is hereby announced that the updates relating to the OpenPeppol November Release 2026 for the Billing and Other Processes have been published. These updates will become mandatory starting from 22nd February 2027. We inform you that the updates related to the November Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses: Billing. Order only; Ordering; Order Agreement; Despatch Advice; We advise implementing these changes in time and downloading the schematron for the validation of the updated documents.</summary></entry><entry xml:lang="en"><title type="html">Introduction of Message Level Status (MLS) in Peppol Transactions</title><link href="https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions/" rel="alternate" type="text/html" title="Introduction of Message Level Status (MLS) in Peppol Transactions" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactionsl</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions/">&lt;p&gt;The Message Level Status (MLS) is a new Peppol message associated with a document exchanged between two Access Points. It is used by the recipient’s Access Point (Corner 3) to notify the sender’s Access Point (Corner 2) of the document’s receipt status and the outcome of its delivery to the final recipient (Corner 4).
+&lt;/ul&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">It is hereby announced that the updates relating to the OpenPeppol November Release 2026 for the Billing and Other Processes have been published. These updates will become mandatory starting from 22nd February 2027. At the same time, the following updates for the Billing process have also been published: the new versions of the FatturaPA and FatturaPR format Technical Specifications (FPA_v1.5 Technical Specifications, FPR_v1.10 Technical Specifications and SDI_v2.1 controls) and the Technical Rules for European invoices (Italian Revenue Agency Technical Rules for the management of European invoices, version 2.7). These updates will become mandatory starting from 11th January 2027. We inform you that the updates related to the November Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses: Billing. Order only; Ordering; Order Agreement; Despatch Advice; We advise implementing these changes in time and downloading the schematron for the validation of the updated documents.</summary></entry><entry xml:lang="it"><title type="html">Peppol November Release 2026 e adeguamenti delle specifiche di FatturaPA e della Fatturazione Europea</title><link href="https://peppol.agid.gov.it/it/news/Peppol-November-Release-2026-e-adeguamenti-delle-specifiche-di-FatturaPA-e-della-Fatturazione-Europea/" rel="alternate" type="text/html" title="Peppol November Release 2026 e adeguamenti delle specifiche di FatturaPA e della Fatturazione Europea" /><published>2026-12-24T00:00:00+00:00</published><updated>2026-12-24T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/it/news/Peppol-November-Release-2026-e-adeguamenti-delle-specifiche-di-FatturaPA-e-della-Fatturazione-Europea</id><content type="html" xml:base="https://peppol.agid.gov.it/it/news/Peppol-November-Release-2026-e-adeguamenti-delle-specifiche-di-FatturaPA-e-della-Fatturazione-Europea/">&lt;p&gt;Si comunica che sono stati pubblicati gli aggiornamenti relativi alla November Release 2026 di OpenPeppol per i processi di Fatturazione e Altri processi.&lt;/p&gt;
+
+&lt;p&gt;Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno &lt;strong&gt;22 febbraio 2027&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;Contestualmente sono stati pubblicati per il processo di Fatturazione gli adeguamenti relativi alla nuova versione delle Specifiche Tecniche del formato FatturaPA e FatturaPR (Specifiche tecniche FPA_v1.5, Specifiche tecniche FPR_v1.10 e dei controlli SDI_v2.1) e delle Regole Tecniche per la fattura europea (Regole tecniche dell’Agenzia delle Entrate relative alla gestione delle fatture europee versione 2.7).&lt;/p&gt;
+
+&lt;p&gt;Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno &lt;strong&gt;11 gennaio 2027&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;p&gt;Le release notes complete sono disponibili agli indirizzi::&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/invoice/guide/release-notes-it/main.html&quot;&gt;Fatturazione&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/3-order-only/main.html&quot;&gt;Ordinazione Semplice&lt;/a&gt;;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/28-ordering/main.html&quot;&gt;Ordinazione Completa&lt;/a&gt;;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/42-orderagreement/main.html&quot;&gt;Ordinazione Pre-concordata&lt;/a&gt;;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/30-despatchadvice/main.html&quot;&gt;Documento di Trasporto&lt;/a&gt;;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Si consiglia di recepire per tempo tali modifiche e di scaricare gli schematron per la validazione dei documenti aggiornati..&lt;/strong&gt;
+&lt;!--more--&gt;&lt;/p&gt;
+
+&lt;p&gt;Le specifiche tecniche che rimarranno in vigore fino al giorno 21 febbraio 2027 sono disponibili ai seguenti indirizzi:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index_fatt.jsp&quot;&gt;Fatturazione&lt;/a&gt;;&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/my_index.jsp&quot;&gt;Altri processi (Ordinazione semplice, Ordinazione completa, Ordinazione pre-concordata, Documento di trasporto)&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Di seguito si riportano i cambiamenti apportati:&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alla sintassi, code lists e artefatti di validazione - &lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/&quot;&gt;Altri processi (ordinazione semplice, ordinazione completa, ordinazione pre-concordata e documento di trasporto)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alla sintassi&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Ordine:
+    &lt;ul&gt;
+      &lt;li&gt;Modifica da obbligatoria a opzionale la cardinalità della struttura Order line requested delivery period - Periodo di esecuzione della linea d’ordine.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alle code lists e artefatti di validazione&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;ISO 6523 ICD list
+    &lt;ul&gt;
+      &lt;li&gt;Aggiunti: 0249,0250,0251, 0245&lt;/li&gt;
+      &lt;li&gt;Modificati: 0208&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;UNCL1001
+    &lt;ul&gt;
+      &lt;li&gt;Aggiunti: 
+ 752,753,754,755,756,757,758,759,762,767,768,769,771,772,773,774,776,777,778,779,813,814,815,816,817,818,819,826,827,828,829,831,832,834,835,836,837,838,839,842,843,844,845,846,847,848,849,854,857,858,859,866,867,868,869,871,872,873,874,875,876,877,878,879,891,892,893,894&lt;/li&gt;
+      &lt;li&gt;Rimossi: 1999&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Modifica da “warning” a “fatal” della severità delle regole PEPPOL-COMMON-R054 (Paesi Bassi), PEPPOL-COMMON-R055 (Paesi Bassi), PEPPOL-COMMON-R056-1 (Paesi Bassi), PEPPOL-COMMON-R056-2 (Paesi Bassi), PEPPOL-COMMON-R057 (Paesi Bassi).&lt;/li&gt;
+  &lt;li&gt;Aggiornamento testuale delle regole PEPPOL-COMMON-R040 (Internazionale), PEPPOL-COMMON-R044 (Italia), PEPPOL-COMMON-R045 (Italia), PEPPOL-COMMON-R046 (Italia), PEPPOL-COMMON-R047 (Italia).&lt;/li&gt;
+  &lt;li&gt;Inserimento delle nuove regole PEPPOL-COMMON-R058 (Lussemburgo), PEPPOL-COMMON-R059 (Lussemburgo), PEPPOL-COMMON-R062 (Belgio) con severità “warning”.&lt;/li&gt;
+  &lt;li&gt;Rimozione regola PEPPOL-T01-R002.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Aggiornamento schematron&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Aggiornamento schematron&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alla documentazione, alle code lists e artefatti di validazione&lt;/strong&gt; - &lt;a href=&quot;https://peppol-docs.agid.gov.it/docs-next-release/my_index_fatt.jsp&quot;&gt;Fatturazione&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alla documentazione&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Aggiornamento dei domini nazionali di utilizzo dei codici 384 e 389 nel campo InvoiceTypeCode, utilizzabili solo per Germania e Slovacchia.&lt;/li&gt;
+  &lt;li&gt;Aggiornamento testuale dei riferimenti al precedente DPR 633/1972 e introduzione dei nuovi riferimenti normativi relativi al D.Lgs 10/2026, in vigore dal 1° gennaio 2027.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Cambiamenti alle code lists e artefatti di validazione&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;ISO 6523 ICD list
+    &lt;ul&gt;
+      &lt;li&gt;Aggiunti: 0245,0249,0250,0251&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;VATEX code list
+    &lt;ul&gt;
+      &lt;li&gt;Aggiunti: VATEX-ES-N1, VATEX-ES-N2, VATEX-ES-IVA20, VATEX-ES-IVA21, VATEX-ES-IVA22, VATEX-ES-IVA23/24, VATEX-ES-IVA25, VATEX-ES-IVA140BIS, VATEX-ES-OTROS, VATEX-ES-IGIC1TR, VATEX-ES-IGIC11, VATEX-ES-IGIC12, VATEX-ES-IGIC13, VATEX-ES-IGIC25, VATEX-ES-IGIC47, VATEX-ES-IGIC90, VATEX-ES-IPSI7, VATEX-ES-IPSI8&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Rimossa regola GR-R-001-5 (Grecia).&lt;/li&gt;
+  &lt;li&gt;Inserimento delle nuove regole SK-R-001 (Slovacchia), SK-R-002 (Slovacchia), SK-R-003 (Slovacchia), SK-R-004 (Slovacchia), SK-R-005 (Slovacchia), SK-R-006 (Slovacchia), SK-R-007 (Slovacchia) PEPPOL-COMMON-R058 (Lussemburgo), PEPPOL-COMMON-R059 (Lussemburgo), PEPPOL-COMMON-R062 (Belgio) con severità “warning”.&lt;/li&gt;
+  &lt;li&gt;Inserimento della nuova regola DE-R-T02 (Germania) e delle nuove regole sintattiche da PEPPOL-EN16931-R141 a PEPPOL-EN16931-R276 con severità “fatal”.&lt;/li&gt;
+  &lt;li&gt;Aggiornamento testuale delle regole DE-R-017 (Germania), PEPPOL-COMMON-R040 (International), PEPPOL-COMMON-R043 (Belgio) PEPPOL-COMMON-R044 (Italia), PEPPOL-COMMON-R045 (Italia), PEPPOL-COMMON-R046 (Italia), PEPPOL-COMMON-R047 (Italia), PEPPOL-EN16931-P0112 (Germania e Slovacchia).&lt;/li&gt;
+  &lt;li&gt;Aggiornamento testuale e modifica da “warning” a “fatal” della severità della regola SE-R-006 (Svezia).&lt;/li&gt;
+  &lt;li&gt;Modifica da “warning” a “fatal” della severità delle regole PEPPOL-COMMON-R054 (Paesi Bassi), PEPPOL-COMMON-R055 (Paesi Bassi), PEPPOL-COMMON-R056-1 (Paesi Bassi), PEPPOL-COMMON-R056-2 (Paesi Bassi), PEPPOL-COMMON-R057 (Paesi Bassi).&lt;/li&gt;
+  &lt;li&gt;Codifica Regime Fiscale (IT): Aggiunto nuovo regime fiscale RF21 Regime forfetario di cui all’art. 86 del D.Lgs 117/2017, aggiornamento testuale dei riferimenti normativi al D.Lgs 10/2026;&lt;/li&gt;
+  &lt;li&gt;Codifica Tipo Documento (IT): Aggiornamento testuale dei riferimenti normativi al D.Lgs 10/2026;&lt;/li&gt;
+  &lt;li&gt;Codifica Natura, VAT Category e VATEX (IT): Aggiornamento testuale delle descrizioni di alcuni codici e dei nuovi riferimenti normativi al D.Lgs 10/2026;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Aggiornamento schematron EN 16931&lt;/strong&gt;&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Aggiornamento schematron EN 16931.&lt;/li&gt;
+&lt;/ul&gt;</content><author><name></name></author><category term="it" /><category term="news" /><summary type="html">Si comunica che sono stati pubblicati gli aggiornamenti relativi alla November Release 2026 di OpenPeppol per i processi di Fatturazione e Altri processi. Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno 22 febbraio 2027. Contestualmente sono stati pubblicati per il processo di Fatturazione gli adeguamenti relativi alla nuova versione delle Specifiche Tecniche del formato FatturaPA e FatturaPR (Specifiche tecniche FPA_v1.5, Specifiche tecniche FPR_v1.10 e dei controlli SDI_v2.1) e delle Regole Tecniche per la fattura europea (Regole tecniche dell’Agenzia delle Entrate relative alla gestione delle fatture europee versione 2.7). Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno 11 gennaio 2027. Le release notes complete sono disponibili agli indirizzi:: Fatturazione. Ordinazione Semplice; Ordinazione Completa; Ordinazione Pre-concordata; Documento di Trasporto; Si consiglia di recepire per tempo tali modifiche e di scaricare gli schematron per la validazione dei documenti aggiornati..</summary></entry><entry xml:lang="en"><title type="html">Introduction of Message Level Status (MLS) in Peppol Transactions</title><link href="https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions/" rel="alternate" type="text/html" title="Introduction of Message Level Status (MLS) in Peppol Transactions" /><published>2026-12-15T00:00:00+00:00</published><updated>2026-12-15T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-(MLS)-in-Peppol-Transactionsl</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/Introduction-of-Message-Level-Status-MLS-in-Peppol-Transactions/">&lt;p&gt;The Message Level Status (MLS) is a new Peppol message associated with a document exchanged between two Access Points. It is used by the recipient’s Access Point (Corner 3) to notify the sender’s Access Point (Corner 2) of the document’s receipt status and the outcome of its delivery to the final recipient (Corner 4).
 &lt;!--more--&gt;&lt;/p&gt;
 
 &lt;p&gt;Service Providers are required to prepare their systems to support both sending and receiving MLS messages. Specifically:
@@ -194,7 +306,4 @@ Si riporta il calendario aggiornato:
   &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/docs/ITA/others/guides/release-notes-it/42-orderagreement/main.html&quot;&gt;Ordinazione Pre-Concordata&lt;/a&gt;;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;hhttps://peppol-docs.agid.gov.it/docs/docs/ITA/others/guides/release-notes-it/30-despatchadvice/main.html&quot;&gt;Documento di Trasporto&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://peppol-docs.agid.gov.it/docs/docs/ITA/invoice/guide/release-notes-it/main.html&quot;&gt;Fatturazione&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><category term="it" /><category term="news" /><summary type="html">Si comunica che in data 17 agosto 2026 sono diventati efficaci gli aggiornamenti relativi alla May Release 2026 di OpenPeppol di cui si è data evidenza attraverso la comunicazione pubblicata in data 9 luglio 2026.</summary></entry><entry xml:lang="en"><title type="html">Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform - technical maintenance notice 31/07/2026 at 1:00 pm-3:30</title><link href="https://peppol.agid.gov.it/en/news/Unified-SMP-Specifics-Portal-Online-Validator-and-Onboarding-Platform%20-%20technical-maintenance-notice-31-7-2026/" rel="alternate" type="text/html" title="Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform - technical maintenance notice 31/07/2026 at 1:00 pm-3:30" /><published>2026-07-24T00:00:00+00:00</published><updated>2026-07-24T00:00:00+00:00</updated><id>https://peppol.agid.gov.it/en/news/technical-maintenance-notice-31-07-2026</id><content type="html" xml:base="https://peppol.agid.gov.it/en/news/Unified-SMP-Specifics-Portal-Online-Validator-and-Onboarding-Platform%20-%20technical-maintenance-notice-31-7-2026/">&lt;p&gt;Notice is hereby given that the PA Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform will undergo technical maintenance from approximately 1:00 pm to 3:30 pm on 31st July 2026.
-&lt;!--more--&gt;&lt;/p&gt;
-
-&lt;p&gt;During this period, the systems may be unavailable and therefore there may be some disruption in the receipt of orders from Participants registered.&lt;/p&gt;</content><author><name></name></author><category term="en" /><category term="news" /><summary type="html">Notice is hereby given that the PA Unified SMP, Specifics Portal, Online Validator, and On-boarding Platform will undergo technical maintenance from approximately 1:00 pm to 3:30 pm on 31st July 2026.</summary></entry></feed>
+&lt;/ul&gt;</content><author><name></name></author><category term="it" /><category term="news" /><summary type="html">Si comunica che in data 17 agosto 2026 sono diventati efficaci gli aggiornamenti relativi alla May Release 2026 di OpenPeppol di cui si è data evidenza attraverso la comunicazione pubblicata in data 9 luglio 2026.</summary></entry></feed>

@@ -6,7 +6,7 @@ ref: peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invo
 excerpt_separator: <!--more-->
 tags:
 categories: news
-permalink: /en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications
+permalink: /en/news/peppol-november-release-2026-and-updates-to-the-FatturaPA-and-European-Invoicing-specifications/
 ---
 It is hereby announced that the updates relating to the OpenPeppol November Release 2026 for the Billing and Other Processes have been published.
 
@@ -20,7 +20,6 @@ We inform you that the updates related to the November Release 2026 of OpenPeppo
  - [Order Agreement](https://peppol-docs.agid.gov.it/docs-next-release/docs/ENG/others/guides/release-notes-it/42-orderagreement/main.html); 
  - [Despatch Advice](https://peppol-docs.agid.gov.it/docs-next-release/docs/ENG/others/guides/release-notes-it/30-despatchadvice/main.html); 
   
-
 **We advise implementing these changes in time and downloading the schematron for the validation of the updated documents.**
 <!--more-->
 

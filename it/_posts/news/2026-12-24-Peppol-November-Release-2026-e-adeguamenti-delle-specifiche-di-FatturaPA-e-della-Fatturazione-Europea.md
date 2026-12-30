@@ -15,7 +15,7 @@ Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno **22 febbrai
 Contestualmente sono stati pubblicati per il processo di Fatturazione gli adeguamenti relativi alla nuova versione delle Specifiche Tecniche del formato FatturaPA e FatturaPR (Specifiche tecniche FPA_v1.5, Specifiche tecniche FPR_v1.10 e dei controlli SDI_v2.1) e delle Regole Tecniche per la fattura europea (Regole tecniche dell’Agenzia delle Entrate relative alla gestione delle fatture europee versione 2.7). 
 
 Tali aggiornamenti avranno efficacia in via obbligatoria dal giorno **11 gennaio 2027**.
-
+<!--more-->
 Le release notes complete sono disponibili agli indirizzi::
 
  - [Fatturazione](https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/invoice/guide/release-notes-it/main.html).
@@ -25,7 +25,7 @@ Le release notes complete sono disponibili agli indirizzi::
  - [Documento di Trasporto](https://peppol-docs.agid.gov.it/docs-next-release/docs/ITA/others/guides/release-notes-it/30-despatchadvice/main.html);
   
 **Si consiglia di recepire per tempo tali modifiche e di scaricare gli schematron per la validazione dei documenti aggiornati..**
-<!--more-->
+
 
 Le specifiche tecniche che rimarranno in vigore fino al giorno 21 febbraio 2027 sono disponibili ai seguenti indirizzi:
 

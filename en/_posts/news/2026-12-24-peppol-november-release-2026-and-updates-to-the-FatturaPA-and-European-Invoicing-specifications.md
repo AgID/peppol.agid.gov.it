@@ -15,7 +15,7 @@ These updates will become mandatory starting from **22nd February 2027**.
 At the same time, the following updates for the Billing process have also been published: the new versions of the FatturaPA and FatturaPR format Technical Specifications (FPA_v1.5 Technical Specifications, FPR_v1.10 Technical Specifications and SDI_v2.1 controls) and the Technical Rules for European invoices (Italian Revenue Agency Technical Rules for the management of European invoices, version 2.7).
 
 These updates will become mandatory starting from **11th January 2027**.
-
+<!--more-->
 We inform you that the updates related to the November Release 2026 of OpenPeppol have been published. The entire release notes are available at the following addresses:
 
  - [Billing](https://peppol-docs.agid.gov.it/docs-next-release/docs/ENG/invoice/guide/release-notes-it/main.html). 
@@ -25,7 +25,7 @@ We inform you that the updates related to the November Release 2026 of OpenPeppo
  - [Despatch Advice](https://peppol-docs.agid.gov.it/docs-next-release/docs/ENG/others/guides/release-notes-it/30-despatchadvice/main.html); 
   
 **We advise implementing these changes in time and downloading the schematron for the validation of the updated documents.**
-<!--more-->
+
 
 The current documentation, accessible until 21st of February 2027, is available at the following addresses:
 

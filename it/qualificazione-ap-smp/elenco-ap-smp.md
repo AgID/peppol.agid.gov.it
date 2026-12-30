@@ -6,7 +6,7 @@ lang: it
 ref: elenco-ap-smp
 order: 2
 child_of_ref: qualificazione-ap-smp
-last_update: 22/05/2025
+last_update: 31/12/2026
 ---
 
 Di seguito è possibile visionare l'elenco dei PEPPOL Access Point Provider

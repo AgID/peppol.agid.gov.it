@@ -23,12 +23,6 @@
   registered_office: Via Spagna, 24 - 37069 Villafranca di Verona
   contact_point: Alberto Gazzani
   contact_info: alberto.gazzani@archivagroup.it
-- business_name: Archivium S.r.l
-  ap: true
-  smp: true
-  registered_office: Corso Francia, 233/D - 10098 Rivoli (TO)
-  contact_point: Giorgio Saglio
-  contact_info: saglio@archivium.digital
 - business_name: Aria S.p.A. - Azienda Regionale per l'Innovazione e gli Acquisti
   ap: true
   smp: false
@@ -233,12 +227,6 @@
   registered_office: Corso Giacomo Matteotti, 15 - Cremona
   contact_point: Daniele Pagliari
   contact_info: daniele.pagliari@net4market.com
-- business_name: Open Source Italia S.r.l.
-  ap: true
-  smp: false
-  registered_office: Via del Molinuzzo, 93 - 59100 Prato
-  contact_point: Paolo Bresci
-  contact_info: paolo.bresci@ositalia.com
 - business_name: SANMARCO INFORMATICA SPA
   ap: true
   smp: true

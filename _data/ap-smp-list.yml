@@ -23,12 +23,18 @@
   registered_office: Via Spagna, 24 - 37069 Villafranca di Verona
   contact_point: Alberto Gazzani
   contact_info: alberto.gazzani@archivagroup.it
-- business_name: Archivium S.r.l
+   business_name: Archivium S.r.l
   ap: true
   smp: true
   registered_office: Corso Francia, 233/D - 10098 Rivoli (TO)
   contact_point: Giorgio Saglio
   contact_info: saglio@archivium.digital
+- business_name: Arratech AB
+  ap: true
+  smp: true
+  registered_office: c/o iOffice, Drottninggatan 33 - 111 51 Stockholm, Sweden
+  contact_point: Ola Andersson
+  contact_info: support+AgID@arratech.com
 - business_name: Aria S.p.A. - Azienda Regionale per l'Innovazione e gli Acquisti
   ap: true
   smp: false
@@ -125,6 +131,18 @@
   registered_office: Via Ettore Bugatti, 15 - 20142 Milano 
   contact_point: Danilo Parotti
   contact_info: customer@fabersystem.it
+- business_name: Finomnia S.p.A.	
+  ap: true
+  smp: false
+  registered_office: Via Antonio Cechov 50/2 – 20151 Milano (MI)
+  contact_point: Segreteria Commerciale
+  contact_info: peppol@finomnia.com
+- business_name: Gestisco Italia S.r.l. 
+  ap: true
+  smp: true
+  registered_office: Piazza Emilia 5 – 20129 Milano (MI)
+  contact_point: Alessandro Cesarini
+  contact_info: peppol@gestisco.it
 - business_name: IFIN Sistemi S.r.l. a socio unico
   ap: true
   smp: true
@@ -204,6 +222,12 @@
   contact_point: Emiliano Minella
   contact_info: emiliano.minella@gmail.com
 - business_name: NET4MARKET - CSAMED S.r.l. 
+  ap: true
+  smp: false
+  registered_office: Corso Giacomo Matteotti, 15 - Cremona
+  contact_point: Daniele Pagliari
+  contact_info: daniele.pagliari@net4market.com
+  business_name: NET4MARKET - CSAMED S.r.l. 
   ap: true
   smp: false
   registered_office: Corso Giacomo Matteotti, 15 - Cremona
